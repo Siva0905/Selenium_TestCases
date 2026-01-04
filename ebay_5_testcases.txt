@@ -1,0 +1,5 @@
+TC_EB_01 | Login valid user | On login page | Enter email, password, click login | Captcha or login success
+TC_EB_02 | Login invalid user | On login page | Enter invalid creds | Error message shown
+TC_EB_03 | Search product | On homepage | Search laptop | Results shown
+TC_EB_04 | Add product to cart | On product page | Click add to cart | Item added
+TC_EB_05 | Remove product from cart | Cart has item | Click remove | Item removed
